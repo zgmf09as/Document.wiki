@@ -1,4 +1,4 @@
-#25장 익스텐션
+# 25장 익스텐션
 
 사용자 정의 자료형을 확장이 목적인 기능으로 이미 존재하는 클래스, 구조체, 열거형, 프로토콜 등등 수정 없이 기능을 추가하는 것을 말한다.
 **직접 수정할 수 없는 경우, 구현이 복잡할 때 기능별로 분리하는 용도로 사용**
@@ -8,7 +8,7 @@
  extension 확장 형식, [ 프로토콜1], [프로토콜2] { //코드 }
 ```
 
-####할 수 있는것
+#### 할 수 있는것
 - Computed type/instance Propertie 추가
 - Instance/type 메소드 정의
 - 새로운 이니셜라이즈 제공
@@ -101,7 +101,7 @@ someInt.square()
 // someInt is now 9
 ```
 
-###열거형
+### 열거형
 ```swift
 extension Int {
     enum Kind {
@@ -136,13 +136,13 @@ printIntegerKinds([3, 19, -27, 0, -6, 0, 7])
 // Prints "+ + - 0 - 0 + "
 ```
 
-#26장 제네릭
+# 26장 제네릭
 
 자료형에 의존하지 않는 범용 코드 작성하여 **재사용성**과 **편의성** 높이는 것
 특히 컬렉션 자료형이 대표적인 제네릭으로 구현 되어있다.
 
 
-###기본형
+### 기본형
 <> 사이에 T 와같은 문자를 이용해 일반화할 자료형을 지정하는 방식으로 다른 언어와 같다.
 
 ```swift
@@ -159,7 +159,7 @@ let doubleColor = Color(red: 128.0, green: 80.0, blue: 200.0)
 // Color<Double> Call
 ```
 
-###형식 제약
+### 형식 제약
 일반적으로  T를 사용하여 타입에 상관없는 형태를 이용하는데 특정연산시 사용할 수 없는 타입이 들어오는 경우를 막기위해서 사용하는 것을 말한다. 
 제약은 클래스와 프로토콜만 가능하다.
 
@@ -195,7 +195,7 @@ let result = compare(lhs: black, rhs: white)
 // false
 ```
 
-###특수화
+### 특수화
 제네릭 함수와 동일한 이름 가지고 있고 파라미터의 자료형이 특정된 함수를 구현하는 것
 
 ```swift
@@ -238,11 +238,11 @@ extension Stack {
 }
 ```
 
-###Associated Types
+### Associated Types
 프로토콜을 제네릭으로 선언하는 경우 아래 문법을 선언해야한다.
 > associatedtype 연관 형식 이름
 
-##예제
+## 예제
 ```swift
 protocol Container {
     mutating func append(_ item: ...)
@@ -312,7 +312,7 @@ struct Stack<T>: Container {
 }
 ```
 
-###Where
+### Where
 연관 형식에 제약을 거는 경우 사용
 
 ```swift
