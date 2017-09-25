@@ -348,3 +348,5 @@ extension Stack where T: Equatable {
     }
 }
 ```
+
+reference : https://developer.apple.com/library/content/documentation/Swift/Conceptual/Swift_Programming_Language/Generics.html#//apple_ref/doc/uid/TP40014097-CH26-ID179
